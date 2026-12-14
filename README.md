@@ -259,3 +259,4 @@ inputs. Malformed input fails closed with exit code `2`.
 ## License
 
 BSD-3-Clause.
+ 
