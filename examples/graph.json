@@ -1,0 +1,16 @@
+{
+  "nodes": [
+    { "id": "n_main", "name": "main", "file": "src/main.c", "line": 12, "is_root": true },
+    { "id": "n_cfg", "name": "parse_config", "file": "src/config.c", "line": 40 },
+    { "id": "n_read", "name": "SSL_read", "file": "src/tls.c", "line": 88 },
+    { "id": "n_inflate", "name": "inflate", "file": "src/http.c", "line": 210 },
+    { "id": "n_shut", "name": "SSL_shutdown", "file": "src/tls.c", "line": 140 },
+    { "id": "n_helper", "name": "cleanup", "file": "src/util.c", "line": 5 }
+  ],
+  "edges": [
+    { "from": "n_main", "to": "n_cfg" },
+    { "from": "n_cfg", "to": "n_read" },
+    { "from": "n_helper", "to": "n_shut" },
+    { "from": "n_inflate", "to": "n_helper" }
+  ]
+}
